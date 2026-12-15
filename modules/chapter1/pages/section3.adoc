@@ -55,7 +55,7 @@ Similarly, check out FP4 versions when Nvidia Blackwell hardware is available.
 |===
 --
 
-Please refer to the compatiblity chart https://docs.vllm.ai/en/latest/features/quantization/supported_hardware.html[^] for up to date quantization support in vLLM.
+Please refer to the compatiblity chart https://docs.vllm.ai/en/latest/features/quantization/index.html#supported-hardware[^] for up to date quantization support in vLLM.
 
 
 
